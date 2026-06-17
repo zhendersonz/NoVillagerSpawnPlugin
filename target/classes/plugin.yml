@@ -1,0 +1,17 @@
+name: NoVillagerSpawn
+version: 1.0.0
+main: com.hendi.novillagerspawn.NoVillagerSpawn
+api-version: 1.26
+author: HENDI
+description: Prevent villagers from spawning
+
+commands:
+  removevillagers:
+    description: Remove todos os aldeoes do servidor
+    usage: /removevillagers
+    permission: novillagerspawn.remove
+
+permissions:
+  novillagerspawn.remove:
+    description: Permite usar /removevillagers
+    default: op
